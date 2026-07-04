@@ -26,5 +26,13 @@ include:
     shield: skreecustom_left
   - board: seeeduino_xiao_ble
     shield: skreecustom_right
+  - board: seeeduino_xiao_ble
+    shield: skreecustom_left
+    snippet: zmk-usb-logging
+    artifact-name: skreecustom_left_logging
+  - board: seeeduino_xiao_ble
+    shield: skreecustom_right
+    snippet: zmk-usb-logging
+    artifact-name: skreecustom_right_logging
 #  - board: seeeduino_xiao_ble
 #    shield: settings_reset 
